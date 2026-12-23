@@ -2,17 +2,22 @@
 title: "Open Field"
 description: "Big-picture football analysis, built on public data."
 author: ""
-theme: minima
+# Minima 3 as a remote theme (pinned to a commit so updates can't break the site unexpectedly)
+remote_theme: "jekyll/minima@4de3223"
+plugins:
+  - jekyll-remote-theme
+  - jekyll-feed
+  - jekyll-seo-tag
 markdown: kramdown
 permalink: pretty
 baseurl: "/open-field"      # site lives at https://<user>.github.io/open-field/
 
 minima:
+  skin: auto          # follows the reader's system light/dark setting (options: classic, dark, auto, solarized)
+  nav_pages:
+    - index.md
+    - about.md
   social_links: []
-
-header_pages:
-  - index.md
-  - about.md
 
 exclude:
   - README.md
