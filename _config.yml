@@ -19,6 +19,11 @@ minima:
     - about.md
   social_links: []
 
+# Reports are published as posts (_posts/), so they appear in the RSS feed (feed.xml).
+future: true                # show a report even if its date is later than the build time
+feed:
+  excerpt_only: true        # feed entries show the summary + link (chart images live on the site)
+
 exclude:
   - README.md
   - LICENSE

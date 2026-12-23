@@ -5,3 +5,11 @@
 .report table { font-size: 0.9rem; }
 .report-list { list-style: none; margin-left: 0; }
 .report-list li { margin-bottom: 1.25rem; }
+
+// Footer: one centered block (title, description, icons)
+.footer-simple { text-align: center; }
+.footer-simple p { margin: 0 0 0.5rem; }
+.footer-title { font-weight: 600; }
+.footer-description { opacity: 0.75; }
+.footer-simple .social-links,
+.footer-simple .social-media-list { display: flex; justify-content: center; margin: 0.5rem 0 0; padding: 0; }

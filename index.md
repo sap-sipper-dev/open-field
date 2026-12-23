@@ -3,7 +3,7 @@ layout: base
 title: Reports
 ---
 
-{% assign reports = site.pages | where: "layout", "report" | where: "status", "published" | sort: "date" | reverse %}
+{% assign reports = site.posts | where: "status", "published" %}
 {% if reports.size == 0 %}
 *No reports published yet.*
 {% else %}
