@@ -1,0 +1,9 @@
+---
+layout: default
+---
+<article class="report">
+  <p class="report-meta">
+    {{ page.date | date: "%B %-d, %Y" }}{% if page.data_through %} · Data through {{ page.data_through | date: "%B %-d, %Y" }}{% endif %}{% if page.project_name %} · {{ page.project_name }}{% endif %}
+  </p>
+  {{ content }}
+</article>
