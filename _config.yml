@@ -3,7 +3,7 @@ title: "Open Field"
 description: "Big-picture football analysis, built on public data."
 author: ""
 # Minima 3 as a remote theme (pinned to a commit so updates can't break the site unexpectedly)
-remote_theme: "jekyll/minima@4de3223"
+remote_theme: "jekyll/minima@4de322363fca5927e6f4012cb94f6dad69ab5e6c"
 plugins:
   - jekyll-remote-theme
   - jekyll-feed
